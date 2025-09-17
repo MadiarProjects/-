@@ -63,7 +63,7 @@ public class Manager {
 
     // Метод сверки отчетов
     public void verifyTheReports() {
-        if (monthReport == null || yearlyReport == null) {
+        if (monthReport.expenses.isEmpty() || yearlyReport.expenses.isEmpty()) {
             System.out.println("Сначала нужно считать месячные и годовой отчёты (пункты 1 и 2).");
             return;
         }
@@ -95,7 +95,7 @@ public class Manager {
     // Метод вывода месячные отсчёты
 
     public void printMonthlyReportsInfo() {
-        if (monthReport == null) {
+        if (monthReport.expenses.isEmpty() ) {
             System.out.println("Сначала нужно считать месячные отчёты (пункт 1).");
             return;
         }
